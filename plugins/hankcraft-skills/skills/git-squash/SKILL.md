@@ -15,6 +15,8 @@ Preserve the feature tip's exact Git tree. Each new commit should deliver one in
 
 ## Group the changes
 
+Plan commits from the net diff (`git diff "$base" "$old"`). Omit edits later reverted within the range. When an edit was revised, include its final form in the commit that delivers it. For example, a rename from A through B to C needs only the A-to-C rename. If a mixed commit also contains an independent change that survives, keep that change.
+
 Order commits by dependency. Fold fixups into the change they fix. Split mixed commits at hunk level, even when two behaviors share a file. Use `<type>(<scope>): <subject>` and include the root cause in bug-fix messages.
 
 When the branch contains an OpenSpec change, read its proposal, specs, and task list alongside the implementation diff.
@@ -26,7 +28,7 @@ When the branch contains an OpenSpec change, read its proposal, specs, and task 
 ## Rebuild and verify
 
 1. Inspect the feature worktree for a merge, rebase, or other Git operation in progress. Defer moving its branch until the operation finishes. Create a uniquely named local backup with `git branch "$backup" "$old"` and a detached scratch worktree with `git worktree add --detach "$scratch" "$base"`. Leave the user's index, working files, and untracked files alone.
-2. Build each planned commit in the scratch worktree. Restore whole paths from `old` when they belong to one commit. For shared paths, reconstruct only the current commit's hunks. Review `git diff --cached`, run the relevant checks against that snapshot, and commit. Keep later tasks' changes out of the scratch worktree until their turn.
+2. Build each planned commit in the scratch worktree. Restore whole paths from `old` when they belong to one commit. For shared paths, reconstruct only the current commit's hunks. Review `git diff --cached`, run the relevant checks against that snapshot, and commit. Keep later tasks' changes out of the scratch worktree until their turn. If all edits cancel out, the candidate tip is `base` with zero new commits.
 3. Record the candidate tip as `new`. Inspect `git log --reverse -p "$base..$new"` for commit boundaries and task ticks. Require identical tree IDs from `git rev-parse "$old^{tree}"` and `git rev-parse "$new^{tree}"`. On any mismatch or failed required check, keep the feature ref at its original tip.
 4. After verification, run `git update-ref -m "squash feature commits" "refs/heads/$feature" "$new" "$old"`. The expected old tip protects concurrent commits. If the update fails, stop and inspect the branch. After success, remove the clean scratch worktree and retain the backup.
 
