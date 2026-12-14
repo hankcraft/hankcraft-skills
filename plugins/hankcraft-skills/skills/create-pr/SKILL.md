@@ -37,9 +37,10 @@ Use complete sentences where compression would obscure meaning. Summarize the ch
 
 ## Publish only within the request
 
-- A request for title/body text authorizes drafting only. A request to open a PR or MR authorizes the necessary feature-branch push, request creation, and posting the created URL to a confirmed source Jira ticket, subject to repository rules.
+- A request for title/body text authorizes drafting only. A request to open a PR or MR authorizes the necessary feature-branch push with upstream tracking, request creation, and posting the created URL to a confirmed source Jira ticket, subject to repository rules.
 - Check for an open request with the same target repository, source repository, and branches. Reuse it and update metadata only within the requested scope.
 - Finish the title, body, and required checks first. Honor draft status and repository readiness rules. Pass the resolved repository and branches explicitly. For CLI publication, write the body to a UTF-8 temporary file.
+- Before creating the request, push the feature branch with `git push -u <remote> <branch>` (defaulting `<remote>` to `origin`) so the local branch tracks the pushed remote feature branch. If the remote branch is already up to date without matching upstream tracking (for example, unset or tracking the target branch), still set upstream to `<remote>/<branch>`.
 - **GitHub** — Prefer connected GitHub tools when sufficient. Otherwise use authenticated `gh pr create` with `--body-file` and report the fallback. If asked to merge, select an allowed merge method that keeps the commits.
 - **GitLab** — Use authenticated `glab mr create` with `--description-file` and `--squash-before-merge=false`, or the GitLab API with `squash=false`. Verify the MR's effective squash setting on readback.
 - If either platform requires squashing, report the policy conflict and leave the request unmerged.
