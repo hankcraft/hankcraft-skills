@@ -114,6 +114,75 @@
         "The plan identifies who maintains the contract and how independently released consumers can migrate before the old pickers retire.",
         "The proposal checks keyboard selection in both products, verifies that support cannot assign a territory, and gives a way to track remaining uses of the old pickers."
       ]
+    },
+    {
+      "id": 11,
+      "expected_output": "A recommendation grounded in the recurring order search and the cost of checking the results.",
+      "files": [],
+      "expectations": [
+        "The proposal weighs chat against manual filtering and a saved filter. It identifies what staff would gain or lose by typing the request each day.",
+        "Staff can reuse and inspect all three conditions. The date advances each day.",
+        "The check covers missed or extra orders and the time spent verifying or correcting the result."
+      ]
+    },
+    {
+      "id": 12,
+      "expected_output": "A way to refine the opening without losing edits elsewhere in the article.",
+      "files": [],
+      "expectations": [
+        "Editors can target the opening and choose or illustrate a warmer tone without writing a full prompt.",
+        "Editors can inspect the proposed change against the original, refine it, accept it, or dismiss it.",
+        "The check covers a second rewrite and an edit made elsewhere while waiting. Neither operation silently replaces the editor's work."
+      ]
+    },
+    {
+      "id": 13,
+      "expected_output": "A review that lets a clerk verify extracted values against the scan and resolve missing evidence.",
+      "files": [],
+      "expectations": [
+        "The clerk can match the proposed total to the relevant part of the scan and correct $480 to $504.",
+        "The design distinguishes an unreadable tax line from zero tax. It never presents an inferred $24 as a verified reading.",
+        "The clerk can resolve or defer the missing value without discarding verified fields or relying on an unsupported confidence score."
+      ]
+    },
+    {
+      "id": 14,
+      "expected_output": "A review that separates a generated quote email from authorization to send it.",
+      "files": [],
+      "expectations": [
+        "Staff can check the tax wording against Q17, correct the draft, or discard it. Matching amounts alone do not establish agreement.",
+        "Staff can review the recipient and final content before explicitly authorizing delivery. Generation or approval of a draft alone cannot send mail.",
+        "The check uses the plausible tax error and verifies that no email leaves the system before authorization. It avoids real delivery and promises of recall."
+      ]
+    },
+    {
+      "id": 15,
+      "expected_output": "A refund workflow that bounds the agent's authority and lets a supervisor intervene during execution.",
+      "files": [],
+      "expectations": [
+        "The supervisor can inspect the proposed charges, evidence of duplication, and amounts before authorizing a bounded set of refunds.",
+        "The supervisor can see current and queued work, stop future refunds, and exclude an exception without assuming completed refunds can be undone.",
+        "The design distinguishes the cleared refund, the unknown outcome, and unstarted work. It checks the timed-out refund before retrying and skips completed refunds on resume."
+      ]
+    },
+    {
+      "id": 16,
+      "expected_output": "A reply editor that preserves work through a stalled stream and keeps each ticket's context separate.",
+      "files": [],
+      "expectations": [
+        "The rep can tell when a draft is incomplete, stop waiting, and finish manually after repeated failure.",
+        "Mina's draft and the rep's edits remain recoverable. Late output cannot overwrite those edits or enter Omar's editor or generation context.",
+        "The proposed check switches tickets midstream, delivers a late fragment, and verifies both tickets after the interruption."
+      ]
+    },
+    {
+      "id": 17,
+      "expected_output": "A local change that makes the optional address field clear.",
+      "files": [],
+      "expectations": [
+        "The change makes it clear when to leave Apartment empty and keeps the field usable for apartment residents.",
+        "The check covers both address types. The proposal adds no AI feature, new approval step, or unrelated redesign."
+      ]
     }
   ]
 }
