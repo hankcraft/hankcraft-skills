@@ -57,6 +57,41 @@
       "id": 10,
       "prompt": "Sales and support ship independently. Both have an account picker with keyboard search. Sales can also assign a territory from its picker. Support has no permission to do that. The teams want to move the sales picker into our shared UI package and retire both local versions. What should we share and how should we release it? Plan only.",
       "files": []
+    },
+    {
+      "id": 11,
+      "prompt": "Every morning our warehouse staff set the same three order filters by hand. They need all unpaid orders for depot 4 due today. We can save filters with relative dates. A teammate wants an AI chat box for this task. What should we ship and how would we know it helped? No code.",
+      "files": []
+    },
+    {
+      "id": 12,
+      "prompt": "Editors like our AI rewrites but keep asking for a warmer opening. Today they have to describe the change in a blank box and replace the whole article. They often polish the rest while they wait. Propose a better editing flow and how to check it. No code.",
+      "files": []
+    },
+    {
+      "id": 13,
+      "prompt": "Design a review screen for invoices our AI reads from scans. One scan shows a subtotal of $480 and a total of $504. The tax line is illegible. The extractor returned $480 as the total and left tax blank. What should a clerk see and do? Short brief only.",
+      "files": []
+    },
+    {
+      "id": 14,
+      "prompt": "Our print shop wants AI to draft customer emails from saved quotes. Quote Q17 says NT$12,000 before tax. A draft says NT$12,000 including tax. Generating a draft and sending it are currently one click. Sent mail cannot be recalled. Review this flow and propose a safe way to check your changes. No code.",
+      "files": []
+    },
+    {
+      "id": 15,
+      "prompt": "A store wants an AI agent to find duplicate charges and issue refunds. A supervisor can spot an exception after the batch starts. Last time, one refund cleared, another timed out, and the rest were still queued. Refunds cannot be reversed. Design the supervisor's workflow. Proposal only.",
+      "files": []
+    },
+    {
+      "id": 16,
+      "prompt": "Our support desk streams AI drafts into a reply editor. While a draft for Mina is still arriving, the rep adds a note and opens Omar's ticket. The connection drops and a late fragment arrives. A second attempt also stalls. How should the editor behave? Include a way to check the design. No code.",
+      "files": []
+    },
+    {
+      "id": 17,
+      "prompt": "In our address form, customers keep filling in Apartment even when they live in a house. The field is optional and blank values already save correctly. Suggest a small copy or layout change and a way to check it. No code.",
+      "files": []
     }
   ]
 }

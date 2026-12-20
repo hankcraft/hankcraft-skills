@@ -54,7 +54,7 @@ Published skills use `SKILL.md` under `plugins/hankcraft-skills/skills/`. See [M
   - `c4-modeling` — Elicit system context, containers, components, and relationships.
   - `code-to-c4` — Recover evidence-backed C4 models from existing code.
   - `likec4` — Generate and validate LikeC4 architecture source and views.
-- [`web-app-design`](plugins/hankcraft-skills/skills/web-app-design/SKILL.md) helps you design a web app, improve a workflow, or plan a UI design system. Use it for a design brief, a review, a prototype, or implementation.
+- [`web-app-design`](plugins/hankcraft-skills/skills/web-app-design/SKILL.md) helps you design a web app, decide where AI assistance fits, improve a workflow, or plan a UI design system. Use it for a design brief, a review, a prototype, or implementation.
 - `hono-backend` — Build and maintain production Hono backends.
 - `bun-toolchain` — Configure Bun TypeScript projects with Oxlint, Oxfmt, and Lefthook.
 - `gcp-terraform` — Manage GCP infrastructure with Terraform in Bun monorepos.

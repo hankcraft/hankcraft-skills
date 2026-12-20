@@ -14,6 +14,16 @@ Use a safe test account or local data. Avoid live transactions, notifications, a
 
 For an existing workflow, repeat the baseline and check an adjacent path that shares the change. When implementing a fix, add a focused regression test where the project supports one. Rerun the affected checks.
 
+## Check AI features
+
+Try different valid answers to the same request, a plausible error, and missing evidence. A meeting summary might turn a proposed deadline into a commitment. Check whether people can verify and correct that claim.
+
+Regenerate one part while editing another. Check that the new result preserves manual edits. Try short, long, malformed, and interrupted results. Switch records before a late response arrives. Check that neither the response nor its context enters the next task.
+
+For consequential actions, verify that generating or editing a draft has no external effect. Stop a batch midway. Confirm that only authorized items changed and that resuming cannot repeat a completed action.
+
+When the prompt or context changes, replay the same examples and record the versions used. Compare task completion with the unassisted path, including review time, missed errors, and recovery after failure.
+
 ## Check shared decisions
 
 Try the shared rule in the pilot and a second workflow when available. Check what must stay consistent and what each task needs to vary. If only one use exists, state what a second use would need to confirm.

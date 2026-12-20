@@ -1,6 +1,6 @@
 ---
 name: web-app-design
-description: Design a web app or feature, review an existing UI, improve a workflow, or plan a UI design system. Use for product UX decisions about navigation, hierarchy, interactions, visual design, usability, design tokens, and shared components. Supports design briefs, critiques, prototypes, and implementation. Skip backend-only changes, system architecture, and mechanical edits with no design decision.
+description: Design a web app or feature, review an existing UI, improve a workflow, or plan a UI design system. Use for product UX decisions about AI assistance and delegated actions, navigation, hierarchy, interactions, visual design, usability, design tokens, and shared components. Supports design briefs, critiques, prototypes, and implementation. Skip backend-only changes, system architecture, and mechanical edits with no design decision.
 ---
 
 # Web app design
@@ -21,6 +21,8 @@ Choose the route for the task, even when the repository already exists.
 | Plan a UI design system or define shared patterns, tokens, or component behavior | [Plan a design system](references/design-system.md) |
 
 For a local change, trace the affected interaction and its immediate consequences. Reuse existing patterns without reopening system decisions. Skip product discovery when the brief already settles the decision. Read only the guides needed for the task.
+
+When deciding whether or how AI should suggest, generate, or act for someone, use [Design an AI feature](references/ai-features.md) alongside the relevant workflow guide.
 
 ## Choose a design
 
