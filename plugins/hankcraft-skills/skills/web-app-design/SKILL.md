@@ -25,6 +25,8 @@ For a local change, trace the affected interaction and its immediate consequence
 
 For a consequential choice, connect the user's constraint to the design, its cost, and a way to check it. Use [first principles](references/first-principles.md) when plausible approaches conflict. Identify what change in context would reverse the choice.
 
+For repeated work, walk through two consecutive tasks. Specify what survives an interruption and what resets between people or records. Keep useful workspace settings without carrying private data into the next task.
+
 When shaping a screen, use [visual design](references/visual-design.md) to establish a reading order and a visual character that fits the product. Honor explicit brand, accessibility, and platform constraints.
 
 ## Deliver what the user requested
