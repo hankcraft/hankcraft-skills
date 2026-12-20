@@ -1,0 +1,21 @@
+# Check the task
+
+Choose checks that could disprove the design decision. For a brief or a static review, walk through the available material and specify what still needs a working prototype or participants.
+
+## Test a working interface
+
+Use a safe test account or local data. Avoid live transactions, notifications, and destructive changes. Run the project's relevant checks and exercise the interface in a browser when available.
+
+1. Begin where the user enters. Perform the core task through a visible result. Check the underlying change when the UI promises persistence.
+2. Trigger the most consequential failure or interruption. Check what survives, what the user can do next, and whether retry can create duplicates.
+3. Inspect the rendered hierarchy with realistic data. Try relevant extremes such as empty results, many rows, long translated text, or delayed responses.
+4. Check the affected layout at narrow and wide widths and with zoom. Look for clipped controls, lost context, and actions hidden behind fixed elements.
+5. Complete the affected interaction by keyboard. Check visible focus, accessible names, error announcements, and focus after dismissal. Test touch or reduced motion when the design depends on gestures or animation.
+
+For an existing workflow, repeat the baseline and check an adjacent path that shares the change. When implementing a fix, add a focused regression test where the project supports one. Rerun the affected checks.
+
+## Report evidence
+
+Describe the task, conditions, and observed outcome. If a browser, account, or dataset was unavailable, state what you inspected and which behavior remains unverified.
+
+Separate direct observations from predictions. A filter that survives navigation is observable. Faster completion or lower anxiety requires evidence from people performing the task. Name the smallest follow-up test for any important unresolved assumption.
