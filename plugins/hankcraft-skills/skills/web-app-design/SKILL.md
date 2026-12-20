@@ -1,6 +1,6 @@
 ---
 name: web-app-design
-description: Design a new web app or feature, review an existing UI, or improve a web workflow. Use for product UX decisions about navigation, information hierarchy, interactions, visual design, and usability. Supports design briefs, critiques, prototypes, and implementation. Skip backend-only changes, system architecture, and mechanical code edits with no design decision.
+description: Design a web app or feature, review an existing UI, improve a workflow, or plan a UI design system. Use for product UX decisions about navigation, hierarchy, interactions, visual design, usability, design tokens, and shared components. Supports design briefs, critiques, prototypes, and implementation. Skip backend-only changes, system architecture, and mechanical edits with no design decision.
 ---
 
 # Web app design
@@ -18,8 +18,9 @@ Choose the route for the task, even when the repository already exists.
 | New app or workflow | [Design a new product](references/new-product.md) |
 | Review, redesign, or improve an existing task | [Diagnose the existing product](references/existing-product.md) |
 | New capability inside an existing flow | Trace the affected path with the existing product guide. Use the new product guide for the added decisions. |
+| Plan a UI design system or define shared patterns, tokens, or component behavior | [Plan a design system](references/design-system.md) |
 
-For a local change, trace the affected interaction and its immediate consequences. Skip product discovery when the brief already settles the decision. Read only the guides needed for the task.
+For a local change, trace the affected interaction and its immediate consequences. Reuse existing patterns without reopening system decisions. Skip product discovery when the brief already settles the decision. Read only the guides needed for the task.
 
 ## Choose a design
 
@@ -32,6 +33,7 @@ When shaping a screen, use [visual design](references/visual-design.md) to estab
 ## Deliver what the user requested
 
 - For a design brief, show the proposed flow and key screens with realistic content. Explain the main tradeoff and how to test it. Stop before code.
+- For a design system plan, show the first use, what to share, what stays local, and how to adopt and check the change. Stop before code.
 - For a review, prioritize observed problems, what to preserve, and how to check each proposed fix. Leave the product unchanged.
 - For a prototype, make the uncertain interaction usable. Label simulated data or actions.
 - For implementation, carry the decision through working code and verification. Reuse the project's components and conventions. Connect the real data and actions in scope. Preserve permissions and handle failures.
