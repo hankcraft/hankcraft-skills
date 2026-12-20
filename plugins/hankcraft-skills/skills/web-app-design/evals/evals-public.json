@@ -32,6 +32,31 @@
       "id": 5,
       "prompt": "Our web app stores shipment events. Suggest a database index for SELECT * FROM events WHERE shipment_id = ? ORDER BY created_at DESC. Leave the UI alone.",
       "files": []
+    },
+    {
+      "id": 6,
+      "prompt": "We're building a tool library web app. Members request tools on a phone. Staff approve requests and record pickups in a desktop queue. We launch in two weeks. What should go into our first design system? Give me a short plan only.",
+      "files": []
+    },
+    {
+      "id": 7,
+      "prompt": "Our print shop saves quotes dozens of times a day. In the list, Save stores a draft. In the editor, Save also emails the customer. The buttons look identical. A rarely used settings page has four different button styles. Where should our design system cleanup start and how should we roll it out? No code.",
+      "files": []
+    },
+    {
+      "id": 8,
+      "prompt": "Our web app uses teal.600 for inline links, active navigation, and successful payments. In dark mode, links in articles and receipts need to be brighter. The other colors must stay the same. How should we change our design tokens? Proposal only.",
+      "files": []
+    },
+    {
+      "id": 9,
+      "prompt": "Support agents and editors use the same file upload field. Both need to retry failed uploads. Editors also preview images, write captions, and approve publication. A teammate wants to add isEditor and showApproval switches. Propose a component contract for design and engineering. No code.",
+      "files": []
+    },
+    {
+      "id": 10,
+      "prompt": "Sales and support ship independently. Both have an account picker with keyboard search. Sales can also assign a territory from its picker. Support has no permission to do that. The teams want to move the sales picker into our shared UI package and retire both local versions. What should we share and how should we release it? Plan only.",
+      "files": []
     }
   ]
 }

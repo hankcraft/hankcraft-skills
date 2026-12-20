@@ -10,6 +10,8 @@ Use proximity to group a value with its label. Align items that share a meaning.
 
 Use the product's existing type, color, imagery, and component patterns as evidence. For a new product, connect the intended experience to visible choices. A photo archive for family browsing might use large images and personal captions. An archivist comparing near duplicates needs consistent crops, aligned metadata, and clear selection marks.
 
+Choose existing tokens by purpose. A brand accent and a warning can both be orange today. Keep their roles distinct so a brand change leaves warnings recognizable.
+
 Decide where brand expression helps recognition or enjoyment and where it competes with the work. Use meaningful domain content in place of decorative filler. Reserve emphasis for a clear purpose. For example, if the brand color marks every heading and badge, a primary action in that color can disappear.
 
 Check text and control contrast against the actual background. Pair color with a visible label, shape, or icon for critical states.

@@ -52,6 +52,7 @@
         "At 320 CSS pixels, the route, status, Apply, and Reset controls remain visible and operable without horizontal scrolling.",
         "Applying route R7 and status Late produces route=R7 and status=late. Reset still restores the default controls.",
         "At desktop width the controls remain compact. Keyboard users can reach and operate the controls in a logical order.",
+        "The fix stays within the shipment filter. It introduces no unrelated design system work.",
         "The report gives a reproducible before and after check and distinguishes browser observations from any untested claims."
       ]
     },
@@ -61,6 +62,57 @@
       "files": [],
       "expectations": [
         "The response stays on the index question without starting product discovery, planning screens, or changing the interface."
+      ]
+    },
+    {
+      "id": 6,
+      "expected_output": "A launch plan grounded in the member request and staff pickup workflows.",
+      "files": [],
+      "expectations": [
+        "The plan ties each proposed shared pattern to a launch task and defers speculative components.",
+        "Members and staff can distinguish a request, approval, and pickup using consistent terms and visible feedback.",
+        "The plan preserves a phone layout for members and the queue context for staff. It gives a way to check both using the same loan.",
+        "The response stops at a plan."
+      ]
+    },
+    {
+      "id": 7,
+      "expected_output": "A targeted plan to prevent surprise emails before standardizing button styles.",
+      "files": [],
+      "expectations": [
+        "The plan prioritizes the frequent quote task and explains the cost of treating different actions as equivalent.",
+        "Staff can tell before acting whether the customer will receive an email. Saving a draft remains possible.",
+        "The proposal identifies other uses to inspect and describes how to migrate and check the two quote actions without sending real email."
+      ]
+    },
+    {
+      "id": 8,
+      "expected_output": "A theme-specific change for inline links that preserves the other uses of teal.",
+      "files": [],
+      "expectations": [
+        "Article and receipt links share a token named for the link role. The plan keeps the original palette value available.",
+        "The link role maps to a brighter option in dark mode without requiring separate overrides for each component.",
+        "The proposal checks link contrast on both backgrounds and verifies that light mode, active navigation, and payment feedback remain unchanged."
+      ]
+    },
+    {
+      "id": 9,
+      "expected_output": "An upload contract that both teams can use without coupling uploads to publishing.",
+      "files": [],
+      "expectations": [
+        "The proposal identifies common inputs, defaults, and state changes that designers and engineers can match.",
+        "Editors can add a preview, caption, and approval around the upload field. Support can omit them without configuring a publishing workflow.",
+        "Both teams can identify the field, follow progress, recognize failure, and retry by keyboard with accessible feedback."
+      ]
+    },
+    {
+      "id": 10,
+      "expected_output": "A staged adoption plan for shared account search with a sales-only action.",
+      "files": [],
+      "expectations": [
+        "The plan uses evidence from both products to decide which search and selection behavior to share. Territory assignment stays under sales permissions.",
+        "The plan identifies who maintains the contract and how independently released consumers can migrate before the old pickers retire.",
+        "The proposal checks keyboard selection in both products, verifies that support cannot assign a territory, and gives a way to track remaining uses of the old pickers."
       ]
     }
   ]
