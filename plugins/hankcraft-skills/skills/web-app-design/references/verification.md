@@ -14,6 +14,12 @@ Use a safe test account or local data. Avoid live transactions, notifications, a
 
 For an existing workflow, repeat the baseline and check an adjacent path that shares the change. When implementing a fix, add a focused regression test where the project supports one. Rerun the affected checks.
 
+## Check shared decisions
+
+Try the shared rule in the pilot and a second workflow when available. Check what must stay consistent and what each task needs to vary. If only one use exists, state what a second use would need to confirm.
+
+Verify that token changes reach the intended roles and leave others unchanged. Check contrast for affected color pairs in each supported theme. For a shared component, compare the design contract with the rendered defaults, states, and keyboard behavior in each use.
+
 ## Report evidence
 
 Describe the task, conditions, and observed outcome. If a browser, account, or dataset was unavailable, state what you inspected and which behavior remains unverified.
