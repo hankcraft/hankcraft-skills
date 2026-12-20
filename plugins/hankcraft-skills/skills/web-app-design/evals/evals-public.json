@@ -1,0 +1,37 @@
+{
+  "skill_name": "web-app-design",
+  "artifact_type": "evals-public",
+  "schema_version": 2,
+  "evals": [
+    {
+      "id": 0,
+      "prompt": "Design the booking flow for a new rehearsal studio web app. A musician visits once a year on a phone to book a room for four players after 6 pm. Twelve rooms vary in price and capacity. Availability can change before confirmation. Give me a short design brief only.",
+      "files": []
+    },
+    {
+      "id": 1,
+      "prompt": "Design the booking flow for a new rehearsal studio web app. A receptionist takes dozens of calls per shift on a desktop. A caller needs a room for four players after 6 pm. Twelve rooms vary in price and capacity. Availability can change before confirmation. Give me a short design brief only.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Review our expense form based only on this support note. 'On a timeout the page says Failed. Try again. The fields stay filled in. I tried again and later saw two receipts.' A teammate wants to clear the form after each attempt. What would you change and how would you check it? No code.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Our editorial web app lets editors publish one draft at a time. They use a filtered list, open a draft with Enter and return with Escape. Plan a bulk publish feature for that list. Only some drafts are eligible. Publishing sends subscribers an email that cannot be recalled. Keep this to a design proposal.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "Improve the shipment filter in dispatch.html for couriers on 320px phones. They can enter a route but have trouble applying it. Desktop dispatchers need the current compact workflow. Keep the existing URL parameters and reset behavior. Implement the change and check it in a browser.",
+      "files": ["evals/files/dispatch.html"]
+    },
+    {
+      "id": 5,
+      "prompt": "Our web app stores shipment events. Suggest a database index for SELECT * FROM events WHERE shipment_id = ? ORDER BY created_at DESC. Leave the UI alone.",
+      "files": []
+    }
+  ]
+}

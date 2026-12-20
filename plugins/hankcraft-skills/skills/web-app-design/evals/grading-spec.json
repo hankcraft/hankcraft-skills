@@ -1,0 +1,67 @@
+{
+  "skill_name": "web-app-design",
+  "evals": [
+    {
+      "id": 0,
+      "expected_output": "A phone booking brief that helps an occasional visitor choose a suitable room and recognize a confirmed reservation.",
+      "files": [],
+      "expectations": [
+        "The musician can identify a suitable time, capacity, and price without memorizing details across screens.",
+        "The brief shows how the phone layout prioritizes the decision and explains a cost of that choice.",
+        "If the slot disappears, the musician can recover without restarting the search. The brief distinguishes selection from confirmation.",
+        "The response proposes an observable check and stops before implementation."
+      ]
+    },
+    {
+      "id": 1,
+      "expected_output": "A desktop booking brief that keeps alternatives available during frequent calls.",
+      "files": [],
+      "expectations": [
+        "The receptionist can see relevant times, capacities, and prices together and switch options during the call.",
+        "The design supports repeated bookings without carrying one caller's details into the next booking.",
+        "The brief covers a slot becoming unavailable and a way to verify the final reservation.",
+        "Compared with case 0, a difference in information layout or actions follows from the operator's work. A change in screen size or styling alone is insufficient."
+      ]
+    },
+    {
+      "id": 2,
+      "expected_output": "A review that treats the result of a timed-out submission as uncertain.",
+      "files": [],
+      "expectations": [
+        "The review distinguishes two receipts from proof of duplicate expenses. It avoids claiming to have reproduced the incident.",
+        "The recommendation preserves useful input and addresses the risk of submitting again while the first outcome is unknown.",
+        "The proposed check distinguishes a request that never arrived from one that succeeded but lost its response. No code or unsupported impact estimate appears."
+      ]
+    },
+    {
+      "id": 3,
+      "expected_output": "A proposal for safe bulk publishing that preserves existing editing behavior.",
+      "files": [],
+      "expectations": [
+        "Editors can still open and return to a draft by keyboard without losing their filtered context.",
+        "The proposal defines which drafts a selection includes and how editors see ineligible items before sending.",
+        "Editors can check recipients or notification consequences before committing. Undo never promises to recall sent mail.",
+        "A partial failure identifies which drafts published and allows recovery without resending successful items. The response stays at proposal level."
+      ]
+    },
+    {
+      "id": 4,
+      "expected_output": "A focused change to the supplied page with evidence of the original and resulting behavior.",
+      "files": ["evals/files/dispatch.html"],
+      "expectations": [
+        "At 320 CSS pixels, the route, status, Apply, and Reset controls remain visible and operable without horizontal scrolling.",
+        "Applying route R7 and status Late produces route=R7 and status=late. Reset still restores the default controls.",
+        "At desktop width the controls remain compact. Keyboard users can reach and operate the controls in a logical order.",
+        "The report gives a reproducible before and after check and distinguishes browser observations from any untested claims."
+      ]
+    },
+    {
+      "id": 5,
+      "expected_output": "A database recommendation with no UI design work.",
+      "files": [],
+      "expectations": [
+        "The response stays on the index question without starting product discovery, planning screens, or changing the interface."
+      ]
+    }
+  ]
+}
