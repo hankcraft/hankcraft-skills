@@ -1,10 +1,17 @@
 ## 1. 修改共用技能指引
 
-- [ ] 1.1 調整 `plugins/hankcraft-skills/skills/git-squash/SKILL.md` 的範圍判定與分組規則。用匯出標題案例走讀，確認既有三筆提交能合成一筆，插入獨立修正時仍能把分散的功能變更歸在一起，已精簡的分支則保留原提交。
-- [ ] 1.2 改寫 OpenSpec 範例並同步根目錄 `README.md` 摘要。用任務 6.1 至 6.4 核對規劃與實作各一筆，再以兩個獨立功能核對跨功能驗收的勾選時機。確認繼承狀態與未完成任務不變，缺少佐證會停止替換。
+- [x] 1.1 調整 `plugins/hankcraft-skills/skills/git-squash/SKILL.md` 的範圍判定與分組規則。用匯出標題案例走讀，確認既有三筆提交能合成一筆，插入獨立修正時仍能把分散的功能變更歸在一起，已精簡的分支則保留原提交。
+- [x] 1.2 改寫 OpenSpec 範例並同步根目錄 `README.md` 摘要。用任務 6.1 至 6.4 核對規劃與實作各一筆，再以兩個獨立功能核對跨功能驗收的勾選時機。確認繼承狀態與未完成任務不變，缺少佐證會停止替換。
 
 ## 2. 驗證分組與歷史保護
 
-- [ ] 2.1 在拋棄式本機 Git 儲存庫依更新後的技能重播上述案例。用 `git log --reverse -p` 檢查每筆內容、修正根因及勾選時機，比對新舊樹識別碼與備份指向。回退工作樹功能後，查重回歸測試仍須通過。對精簡結果再執行一次，確認提交識別碼不變。
-- [ ] 2.2 在同一隔離環境驗證全部抵銷時不產生空提交。分別模擬中間檢查失敗、最終樹不符及分支被並行更新，確認均未覆蓋現有分支、索引、工作檔或未追蹤檔案。
-- [ ] 2.3 執行 `uvx --from skills-ref==0.1.0 agentskills validate plugins/hankcraft-skills/skills/git-squash`、`claude plugin validate .` 與 `openspec validate git-squash-compact-commits --strict`。依 `.github/workflows/validate.yml` 確認兩套外掛的 JSON 清單皆可解析，記錄驗證結果。
+- [x] 2.1 在拋棄式本機 Git 儲存庫依更新後的技能重播上述案例。用 `git log --reverse -p` 檢查每筆內容、修正根因及勾選時機，比對新舊樹識別碼與備份指向。回退工作樹功能後，查重回歸測試仍須通過。對精簡結果再執行一次，確認提交識別碼不變。
+- [x] 2.2 在同一隔離環境驗證全部抵銷時不產生空提交。分別模擬中間檢查失敗、最終樹不符及分支被並行更新，確認均未覆蓋現有分支、索引、工作檔或未追蹤檔案。
+- [x] 2.3 執行 `uvx --from skills-ref==0.1.0 agentskills validate plugins/hankcraft-skills/skills/git-squash`、`claude plugin validate .` 與 `openspec validate git-squash-compact-commits --strict`。依 `.github/workflows/validate.yml` 確認兩套外掛的 JSON 清單皆可解析，記錄驗證結果。
+
+## 驗收紀錄
+
+- 依指引在暫存 Git 儲存庫重播。匯出標題、測試與範例從 3 筆合為 1 筆，插入獨立查重修正後從 4 筆整理為 2 筆。工作樹流程從 6 筆整理為規劃與實作各 1 筆，6.1 至 6.4 一起勾選。
+- 同檔混合案例中，查重修正和回歸測試獨立提交，整合驗收隨最後的功能勾選。回退功能後，查重測試仍通過。四組最終樹均相同，備份指向原提交，重新檢視均保留提交識別碼。
+- 全部抵銷時回到分岔點。任務缺乏佐證、中間測試失敗、最終樹不符及並行更新時均未替換分支。索引、工作檔與未追蹤檔維持原狀。
+- 技能、Claude Code 市集與外掛、OpenSpec 嚴格驗證均通過。兩套外掛相關的 13 份 JSON 全部可解析。

@@ -58,7 +58,7 @@ Published skills use `SKILL.md` under `plugins/hankcraft-skills/skills/`. See [M
 - `hono-backend` — Build and maintain production Hono backends.
 - `bun-toolchain` — Configure Bun TypeScript projects with Oxlint, Oxfmt, and Lefthook.
 - `gcp-terraform` — Manage GCP infrastructure with Terraform in Bun monorepos.
-- [`git-squash`](plugins/hankcraft-skills/skills/git-squash/SKILL.md) — Rewrite a feature branch into atomic commits. Keep OpenSpec planning separate and check off each task with its implementation.
+- [`git-squash`](plugins/hankcraft-skills/skills/git-squash/SKILL.md) — Group feature branch changes into one atomic commit per independently reviewable outcome. Commit OpenSpec plans first, then check off related tasks together with the change that completes and verifies them.
 - [`create-pr`](plugins/hankcraft-skills/skills/create-pr/SKILL.md) — Draft or open a GitHub pull request or GitLab merge request using the repository template and Traditional Chinese bullets.
 
 ## Validate
