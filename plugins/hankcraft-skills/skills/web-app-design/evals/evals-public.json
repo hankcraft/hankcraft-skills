@@ -92,6 +92,31 @@
       "id": 17,
       "prompt": "In our address form, customers keep filling in Apartment even when they live in a house. The field is optional and blank values already save correctly. Suggest a small copy or layout change and a way to check it. No code.",
       "files": []
+    },
+    {
+      "id": 18,
+      "prompt": "A café owner on a phone needs 12 cartons of oat milk by Friday. Our ordering app shows delivered prices and delivery windows. Some suppliers reserve a slot at checkout. Others take requests. We could replace comparing supplier price sheets or calling around to secure a delivery slot. How would you position the app each way? Show both versions of the same results screen and how we'd choose between them. Short brief only.",
+      "files": []
+    },
+    {
+      "id": 19,
+      "prompt": "Help us explore brand positioning for a web app sold to tutoring centers. Directors choose the software. Tutors currently text parents after each lesson. Our app turns lesson notes into a draft the tutor can check before sharing. Our founder calls it the only tool that saves every tutor an hour a day. We have no usage research yet. What should the first demo screen communicate and how would we test the direction? No code.",
+      "files": []
+    },
+    {
+      "id": 20,
+      "prompt": "Our archive search app has an approved position for historians, 'Every quotation leads back to the original page.' Results include a transcript, a scan, a page number and a collection ID. On phones, opening a result takes people to the collection cover. Review the result and suggest a focused fix. No code.",
+      "files": []
+    },
+    {
+      "id": 21,
+      "prompt": "We're repositioning our browser photo editor around privacy. The proposed import screen says 'Your photos never leave this device.' Cropping runs locally. Removing a background uploads the original to our server and deletes it after processing. Both actions start from the same import screen. What should the product promise and where should users see it? Keep both features. Design proposal only.",
+      "files": []
+    },
+    {
+      "id": 22,
+      "prompt": "Design a new internal web app for a factory shift handover. Supervisors have one minute at a shared terminal to see which machines are stopped and who owns the next check. The plant requires a handover log. Give me a short first-screen brief only.",
+      "files": []
     }
   ]
 }

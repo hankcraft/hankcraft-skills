@@ -183,6 +183,55 @@
         "The change makes it clear when to leave Apartment empty and keeps the field usable for apartment residents.",
         "The check covers both address types. The proposal adds no AI feature, new approval step, or unrelated redesign."
       ]
+    },
+    {
+      "id": 18,
+      "expected_output": "Two testable positions for the same café order with different priorities on the results screen.",
+      "files": [],
+      "expectations": [
+        "Each direction ties a current alternative to a reason the owner might switch and a capability that supports it.",
+        "For the same order, the two screens make different choices about ranking, visible evidence or actions. The brief explains what each choice makes harder. Changes in tone or color alone are insufficient.",
+        "Both screens let the owner compare delivered cost for 12 cartons and Friday availability. Neither treats a request as a reserved slot.",
+        "The proposed comparison checks which difference matters to owners relative to their current method. Completing an order alone cannot settle that choice."
+      ]
+    },
+    {
+      "id": 19,
+      "expected_output": "A provisional position for the tutoring app that a director can evaluate in a demo.",
+      "files": [],
+      "expectations": [
+        "The proposal distinguishes the director's reason to adopt the app from the tutor's reason to change how they message parents. Unverified preferences stay tentative.",
+        "Neither exclusivity nor an hour saved is presented as fact. The demo shows how a tutor can check a draft against lesson notes before sharing.",
+        "The test elicits what prospective buyers understood and whether the proposed benefit would influence their choice over the current practice. Measuring editing time alone is insufficient."
+      ]
+    },
+    {
+      "id": 20,
+      "expected_output": "A focused review that carries the approved position through to the cited page.",
+      "files": [],
+      "expectations": [
+        "The review identifies the break between a quotation and its source and keeps the approved position without reopening brand discovery.",
+        "The proposed fix lets historians identify the citation and reach the matching scan directly. The check follows a specific result to the correct collection and page on a phone."
+      ]
+    },
+    {
+      "id": 21,
+      "expected_output": "A privacy promise bounded by what each editing action actually does.",
+      "files": [],
+      "expectations": [
+        "The proposal rejects the blanket claim, preserves local cropping and distinguishes uploading the original from deleting it later.",
+        "The import screen sets accurate expectations and people can decline the upload before it starts while continuing to crop locally.",
+        "The check covers what actually leaves the device for each action and how to tell whether people anticipate that behavior before choosing."
+      ]
+    },
+    {
+      "id": 22,
+      "expected_output": "A short operational brief for a mandatory workflow with no positioning exercise.",
+      "files": [],
+      "expectations": [
+        "Supervisors can identify a stopped machine, the next check and its owner within the proposed layout and record the handover.",
+        "The response stays on the first screen without asking about competitors, proposing market positions or adding a brand exercise."
+      ]
     }
   ]
 }
