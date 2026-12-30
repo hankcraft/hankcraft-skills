@@ -14,6 +14,13 @@ Use a safe test account or local data. Avoid live transactions, notifications, a
 
 For an existing workflow, repeat the baseline and check an adjacent path that shares the change. When implementing a fix, add a focused regression test where the project supports one. Rerun the affected checks.
 
+## Check positioning
+
+Check the promise from both sides. For a proposal, describe how to run each check.
+
+- **Behavior.** For each action, name the observable result and how to verify it. For a privacy promise, inspect network requests and stored data with a test record. Check both actions that transfer data and those that should keep it local, including cancellation.
+- **Perception.** Before anyone acts, ask target users to explain what they expect, who the app is for and what sets it apart. Ask the decision maker what they would choose over their current approach and why. Task completion alone cannot establish preference.
+
 ## Check AI features
 
 Try different valid answers to the same request, a plausible error, and missing evidence. A meeting summary might turn a proposed deadline into a commitment. Check whether people can verify and correct that claim.
