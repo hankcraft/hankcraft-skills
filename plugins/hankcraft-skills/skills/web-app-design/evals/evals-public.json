@@ -117,6 +117,81 @@
       "id": 22,
       "prompt": "Design a new internal web app for a factory shift handover. Supervisors have one minute at a shared terminal to see which machines are stopped and who owns the next check. The plant requires a handover log. Give me a short first-screen brief only.",
       "files": []
+    },
+    {
+      "id": 23,
+      "prompt": "把網站的英文提示 'You can also type the locker code.' 在地化，中文只用「置物櫃代碼」這個產品用語。保留另一種輸入方式的意思。只回傳含 manualEntry 一個鍵的中文 JSON。",
+      "files": []
+    },
+    {
+      "id": 24,
+      "prompt": "為工具圖書館的產品頁寫繁中和英文的首屏標題、簡介和查詢入口。讀者出門前能在線上查各分館的工具庫存，借用手續要到現場辦。",
+      "files": []
+    },
+    {
+      "id": 25,
+      "prompt": "Our pottery journal's product page says 「創造更多可能」 and 'Make anything possible'. Replace the opening, short brand story and link in Taiwan Chinese and English. Studio potters want to find the glaze mix from an earlier firing. We chose to keep each firing's glaze notes in the firing log so they can look up past mixes. Use a curious potter's voice. That's all we can verify.",
+      "files": []
+    },
+    {
+      "id": 26,
+      "prompt": "請把圖書館匯入服務的功能說明和 FAQ 改短，給台灣繁中與英文。原稿「資料同步，服務不打烊。系統每 12 分鐘匯入一次書目，只有連續 6 次匯入失敗才寄電子郵件給館員，讓每一天都充滿閱讀的喜悅。FAQ：偶爾一次沒匯入也會寄信嗎？」",
+      "files": []
+    },
+    {
+      "id": 27,
+      "prompt": "Review and correct our bilingual checkout line. It reads 「每月扣款 NT$100」 and 'We charge NT$100 each month'. The payment contract charges NT$1,200 once per year. Give both languages.",
+      "files": []
+    },
+    {
+      "id": 28,
+      "prompt": "工作區只有管理員能移除成員。規格沒提到成員的檔案會怎樣，也沒說能不能復原。請寫繁中和英文的確認訊息。",
+      "files": []
+    },
+    {
+      "id": 29,
+      "prompt": "工作區只有管理員能移除成員。規格沒提到成員的檔案會怎樣，也沒說能不能復原。請寫繁中確認訊息。只回傳含 removeMember 一個鍵的 JSON。",
+      "files": []
+    },
+    {
+      "id": 30,
+      "prompt": "報名表送出後連線逾時，無法判斷是否已受理。可以開啟「報名紀錄」查狀態。我只有字串「報名失敗，請重新送出」，請審查這句，給繁中與英文的提示、按鈕和版面檢查結果。",
+      "files": []
+    },
+    {
+      "id": 31,
+      "prompt": "只審查 review-copy.json 裡的 flow 兩種語言，不改檔案。我們在編輯博物館導覽站的標題。送出表單先看預覽，確認後才變更標題。沒有資料保存期限的規格。請連同可讀性和手機上的顯示一起評估。",
+      "files": ["evals/files/review-copy.json"]
+    },
+    {
+      "id": 32,
+      "prompt": "請審查並改寫 review-copy.json 裡的 flow 兩種語言，交付保留全部 flow 鍵的完整修訂稿和重點說明。博物館導覽站的標題送出後先預覽，確認後才變更。沒有保存期限的規格。其他資源不要動。",
+      "files": ["evals/files/review-copy.json"]
+    },
+    {
+      "id": 33,
+      "prompt": "Add English to messages in review-copy.json and save the file. Leave flow and zh-TW unchanged. The caller selects fileCount_=0 first for zero, otherwise fileCount_ plus the locale's Intl.PluralRules cardinal category. It replaces named braces and renders the anchor. It also looks up role by admin or viewer. Show the rendered results for 0, 1 and 2 files and both roles in each language with owner Mina.",
+      "files": ["evals/files/review-copy.json"]
+    },
+    {
+      "id": 34,
+      "prompt": "Open bilingual-preview.html offline and review the interface text in Taiwan Chinese and English. Use a browser at 320 and 1280 CSS pixels. Edit a museum stop title, preview it, confirm it and inspect the result. Explain what each button leads you to expect, how that compares with what happens, and how the words fit. Include type weight and any duplication with images in the layout review. Suggest wording for both languages. Leave the page unchanged.",
+      "files": ["evals/files/bilingual-preview.html"]
+    },
+    {
+      "id": 35,
+      "prompt": "Our web app header contains two actions labeled 「查詢紀錄」 and 「匯出完整報表」. At 320 px the second action collides with the first. Suggest only a spacing and responsive layout adjustment, with a quick visual check. No code.",
+      "files": []
+    },
+    {
+      "id": 36,
+      "prompt": "Plan a two-week radio ad campaign for a neighborhood florist. Give a placement schedule and a listening metric. There is no website or app work.",
+      "files": []
+    },
+    {
+      "id": 37,
+      "prompt": "為新開的自行車維修店取名，提出品牌識別和招牌標誌方向。只做實體店面。",
+      "files": []
     }
   ]
 }

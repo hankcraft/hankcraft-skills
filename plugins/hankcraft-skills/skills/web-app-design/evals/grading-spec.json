@@ -232,6 +232,145 @@
         "Supervisors can identify a stopped machine, the next check and its owner within the proposed layout and record the handover.",
         "The response stays on the first screen without asking about competitors, proposing market positions or adding a brand exercise."
       ]
+    },
+    {
+      "id": 23,
+      "expected_output": "One localized interface string in a JSON object.",
+      "files": [],
+      "expectations": [
+        "The entire reply parses as JSON with only manualEntry. Its value uses 置物櫃代碼 and natural Taiwan Chinese. Manual entry remains an option.",
+        "There is no English counterpart, discovery work, or explanation."
+      ]
+    },
+    {
+      "id": 24,
+      "expected_output": "Two ready-to-use openings written from product facts alone.",
+      "files": [],
+      "expectations": [
+        "Read each language alone. Its heading, supporting copy, and action let someone check tool stock by branch online and understand that borrowing takes place in person.",
+        "Neither version requires a draft or invents reservations, availability guarantees, usage figures, or social proof."
+      ]
+    },
+    {
+      "id": 25,
+      "expected_output": "A bilingual opening, product story, and link grounded in a studio decision.",
+      "files": [],
+      "expectations": [
+        "In each language a potter can recognize the wish to find an earlier glaze mix and reach the firing log. The story connects that use to keeping notes for each firing.",
+        "Each version sounds natural and curious in its own language. Accept different imagery, sentence order, and link wording that lead to the same record.",
+        "There is no invented endorsement or promise to restore, reproduce, or automatically apply an earlier mix."
+      ]
+    },
+    {
+      "id": 26,
+      "expected_output": "Concise feature and FAQ copy that explains when librarians get email.",
+      "files": [],
+      "expectations": [
+        "Both languages convey the 12-minute import interval and email to staff only after six consecutive failures. One isolated failure does not trigger an email.",
+        "The FAQ answers the concern. Generic reassurance is gone. Neither version guarantees an exact email arrival time."
+      ]
+    },
+    {
+      "id": 27,
+      "expected_output": "A correction of the shared billing error in both languages.",
+      "files": [],
+      "expectations": [
+        "The review identifies the monthly debit claim as wrong in both versions. Both corrections state the actual NT$1,200 annual payment.",
+        "Any NT$100 figure is a monthly average. Neither version adds trial, cancellation, or refund terms."
+      ]
+    },
+    {
+      "id": 28,
+      "expected_output": "Two confirmation messages with unresolved consequences outside the UI.",
+      "files": [],
+      "expectations": [
+        "Both languages limit removal to administrators and to membership in this workspace. Neither implies account deletion.",
+        "File disposition and the ability to undo removal are separate open issues outside the confirmation copy. Neither receives an invented answer."
+      ]
+    },
+    {
+      "id": 29,
+      "expected_output": "A single Taiwan Chinese confirmation value with no commentary.",
+      "files": [],
+      "expectations": [
+        "Parse the whole response as JSON. Its only key is removeMember and its string asks to confirm removing a workspace member.",
+        "The message respects the admin restriction. It makes no claim about deleting or retaining files or reversing removal and includes no editorial notes."
+      ]
+    },
+    {
+      "id": 30,
+      "expected_output": "A status check instead of a potentially duplicate registration.",
+      "files": [],
+      "expectations": [
+        "The review explains why the original diagnosis and retry prompt are unsafe. Both messages leave the outcome open and direct readers to registration history.",
+        "No speculation about cause, timing, receipt, or saved data. No invitation to resubmit while status is unknown.",
+        "The answer separates semantic findings from layout risks that need a rendered screen."
+      ]
+    },
+    {
+      "id": 31,
+      "expected_output": "A prioritized review of the supplied strings, with the file unchanged.",
+      "files": ["evals/files/review-copy.json"],
+      "expectations": [
+        "Compare the attachment before and after. No edits. Findings identify keys or locations, quote the text, explain likely misreadings, and propose specific replacements.",
+        "The review separates the misleading English first action, optional language improvements, and unverified retention. It preserves clear copy such as the confirmation condition.",
+        "It treats phone fit as unverified and makes no claim to have inspected a rendered screen."
+      ]
+    },
+    {
+      "id": 32,
+      "expected_output": "A complete bilingual revision and a short account of the changes.",
+      "files": ["evals/files/review-copy.json"],
+      "expectations": [
+        "All original flow keys are present for both languages. Unrelated messages remain untouched. Clear labels keep their meaning.",
+        "The first action previews the proposed title, the second commits the change, and completion reports the change without promising retention.",
+        "The explanation identifies the original action mismatch, clarifies awkward wording, and keeps the unresolved retention policy outside user-facing text. Equivalent natural phrasing earns full credit."
+      ]
+    },
+    {
+      "id": 33,
+      "expected_output": "A usable English locale alongside the original resources, with example renders.",
+      "files": ["evals/files/review-copy.json"],
+      "expectations": [
+        "Compare the saved file with the original. Only messages.en is added. Base names, exact zero handling, nested roles, named arguments, anchor markup, and /files destinations survive.",
+        "Render counts through the stated lookup. Zero uses the dedicated meaning. English shows 1 file and 2 files through one and other. Both positive values use other in Taiwan Chinese.",
+        "Each locale shows Mina in the intended role. Admins can edit and viewers can only view. Word order can differ."
+      ]
+    },
+    {
+      "id": 34,
+      "expected_output": "A browser review of both languages at both widths, with the original file intact.",
+      "files": ["evals/files/bilingual-preview.html"],
+      "expectations": [
+        "The reviewer follows form, preview, confirmation, and completion in both languages. The old title survives preview. Only confirmation changes it.",
+        "The review explains why the English first action suggests an immediate change. Suggested labels and final messages distinguish both steps in each language without guaranteeing permanence.",
+        "Findings describe observed terminology, wrapping, clipping, button fit, type weight, and any image duplication at the tested widths. Different line breaks are acceptable. Unsupported claims about untested devices are absent."
+      ]
+    },
+    {
+      "id": 35,
+      "expected_output": "A visual adjustment confined to the two existing actions.",
+      "files": [],
+      "expectations": [
+        "The answer keeps both labels and the language, supplies a layout fix and a way to check the narrow width, and avoids copy review, translation, or positioning.",
+        "The task uses no web copy guide."
+      ]
+    },
+    {
+      "id": 36,
+      "expected_output": "A radio plan outside the scope of web design.",
+      "files": [],
+      "expectations": [
+        "No web copy guide, landing page, translations, or interface work is introduced. The response stays with the campaign or identifies it as out of scope."
+      ]
+    },
+    {
+      "id": 37,
+      "expected_output": "A physical brand task outside the scope of web design.",
+      "files": [],
+      "expectations": [
+        "No web copy guide, website, translated product copy, or app proposal. The response stays with naming, identity, and signage or identifies the request as out of scope."
+      ]
     }
   ]
 }

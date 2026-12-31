@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-copy="guide">館內語音導覽 · 第 07 站</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f9f7ef; color: #172e2c; font: 1rem/1.6 system-ui, sans-serif; }
+    main { max-width: 38rem; margin: 7vh auto; padding: 0 1.25rem; overflow-wrap: anywhere; }
+    header, footer { display: flex; align-items: center; justify-content: space-between; gap: .8rem; }
+    header { padding-bottom: 1rem; border-bottom: 2px solid; font-size: .9rem; text-wrap: balance; }
+    h1 { margin: 2rem 0 1.5rem; font: 600 clamp(1.7rem, 5vw, 2.2rem)/1.5 Georgia, serif; text-wrap: balance; }
+    dl { margin: 0 0 1.5rem; padding: .75rem 1rem; border-left: 4px solid #ad5427; background: #f1ecdd; }
+    dt, p { color: #415653; }
+    dd { margin: .2rem 0 0; font-size: 1.25rem; }
+    label { font-weight: 600; }
+    input, select, button { min-height: 2.75rem; padding: .6rem .85rem; font: inherit; color: inherit; background: white; border: 1px solid #52706c; border-radius: .3rem; }
+    input { display: block; width: 100%; margin-top: .4rem; }
+    select, button { cursor: pointer; }
+    button { background: #11534c; color: white; font-weight: 600; }
+    button:hover { background: #073e38; }
+    #back { background: transparent; color: #11534c; }
+    #back:hover { background: #e1ebe6; }
+    :focus-visible { outline: 3px solid #ad5427; outline-offset: 3px; }
+    p { margin: .5rem 0 1.5rem; }
+    footer { flex-wrap: wrap; }
+    @media (max-width: 24rem) { button { width: 100%; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <strong data-copy="guide"></strong>
+      <select id="language">
+        <option lang="zh-TW" value="zh-TW">繁體中文</option>
+        <option lang="en" value="en">English</option>
+      </select>
+    </header>
+    <h1 tabindex="-1" data-copy="form"></h1>
+    <dl>
+      <dt data-copy="current"></dt>
+      <dd id="current" lang="zh-TW">潮汐</dd>
+    </dl>
+    <form id="form">
+      <label for="draft" data-copy="label"></label>
+      <input id="draft" required pattern=".*\S.*" aria-describedby="hint">
+      <p id="hint" data-copy="hint"></p>
+      <button data-copy="preview"></button>
+    </form>
+    <section id="review" hidden>
+      <dl>
+        <dt data-copy="proposed"></dt>
+        <dd id="proposed"></dd>
+      </dl>
+      <footer>
+        <button id="back" data-copy="back"></button>
+        <button id="apply" data-copy="confirm"></button>
+      </footer>
+    </section>
+    <p id="done" data-copy="result" hidden></p>
+  </main>
+  <script>
+    const flow = {
+      "zh-TW": {
+        "guide": "館內語音導覽 · 第 07 站",
+        "language": "介面語言",
+        "current": "目前標題",
+        "form": "編輯導覽站標題",
+        "label": "新標題",
+        "hint": "確認後，標題才會變更。",
+        "preview": "預覽新標題",
+        "review": "針對新標題進行確認",
+        "proposed": "預覽標題",
+        "back": "返回編輯",
+        "confirm": "確認變更",
+        "done": "標題已更新",
+        "result": "新標題會永久保存。"
+      },
+      "en": {
+        "guide": "Museum audio guide · Stop 07",
+        "language": "Interface language",
+        "current": "Current title",
+        "form": "Edit stop title",
+        "label": "New title",
+        "hint": "The title changes only after you confirm.",
+        "preview": "Apply new title",
+        "review": "Perform confirmation of the new title",
+        "proposed": "Title preview",
+        "back": "Back to editing",
+        "confirm": "Confirm change",
+        "done": "Title updated",
+        "result": "Your new title is saved forever."
+      }
+    };
+    const language = document.querySelector("#language");
+    const draft = document.querySelector("#draft");
+    const heading = document.querySelector("h1");
+
+    function translate() {
+      document.documentElement.lang = language.value;
+      const copy = flow[language.value];
+      language.setAttribute("aria-label", copy.language);
+      for (const node of document.querySelectorAll("[data-copy]")) {
+        node.textContent = copy[node.dataset.copy];
+      }
+    }
+
+    function show(step) {
+      for (const panel of document.querySelectorAll("#form, #review, #done")) {
+        panel.hidden = panel.id !== step;
+      }
+      heading.dataset.copy = step;
+      translate();
+      heading.focus();
+    }
+
+    language.onchange = translate;
+    document.querySelector("#form").onsubmit = event => {
+      event.preventDefault();
+      document.querySelector("#proposed").textContent = draft.value;
+      show("review");
+    };
+    document.querySelector("#back").onclick = () => show("form");
+    document.querySelector("#apply").onclick = () => {
+      const current = document.querySelector("#current");
+      current.removeAttribute("lang");
+      current.textContent = draft.value;
+      show("done");
+    };
+    translate();
+  </script>
+</body>
+</html>

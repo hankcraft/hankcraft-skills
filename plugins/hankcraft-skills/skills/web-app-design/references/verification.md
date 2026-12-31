@@ -14,6 +14,12 @@ Use a safe test account or local data. Avoid live transactions, notifications, a
 
 For an existing workflow, repeat the baseline and check an adjacent path that shares the change. When implementing a fix, add a focused regression test where the project supports one. Rerun the affected checks.
 
+## Check copy against the task
+
+When wording is in scope, follow the [web copy checks](web-copy.md) in each requested language. Before clicking, predict the effect from the label. Compare it with the product rule, the observed change, and the receipt or final message. A mismatch can survive translation into both languages.
+
+Record which screens, languages, and widths you inspected. If you only have strings, report what the words imply. Treat possible clipping or lost context as risks until you see the layout.
+
 ## Check positioning
 
 Check the promise from both sides. For a proposal, describe how to run each check.
